@@ -21,6 +21,7 @@ ReWear helps people who own many clothes but struggle to create new outfits to d
 - [ ] Step 5 · UI kit, screens, heuristic review (due: session 6)
 - [ ] Step 6 · Prototype, test, case study (due: final review)
 
-## AI use (whole project)
+## Design Files
 
-- ChatGPT · none
+- **Figma Design:** https://www.figma.com/design/SS4tu4ICFGQ5SM8OGSOMUG/ux-project-melika-fatahi?t=ouiMwP4kMpQXKHh1-1
+- **FigJam Research:** https://www.figma.com/board/DngkJ88oI2EIi8T3Sl9MBc/ux-research-melika-fatahi?t=ouiMwP4kMpQXKHh1-1
