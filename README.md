@@ -14,9 +14,9 @@ ReWear helps people who own many clothes but struggle to create new outfits to d
 
 ## Status
 
-- [ ] Step 1 · Idea and references (due: session 2)
-- [ ] Step 2 · Benchmark and interviews (due: session 3)
-- [ ] Step 3 · Insights, persona, journey map, problem (due: session 4)
+- [x] Step 1 · Idea and references (due: session 2)
+- [x] Step 2 · Benchmark and interviews (due: session 3)
+- [x] Step 3 · Insights, persona, journey map, problem (due: session 4)
 - [ ] Step 4 · Concept, sitemap, user flow, wireframes (due: session 5)
 - [ ] Step 5 · UI kit, screens, heuristic review (due: session 6)
 - [ ] Step 6 · Prototype, test, case study (due: final review)
@@ -25,3 +25,4 @@ ReWear helps people who own many clothes but struggle to create new outfits to d
 
 - **Figma Design:** https://www.figma.com/design/SS4tu4ICFGQ5SM8OGSOMUG/ux-project-melika-fatahi?t=ouiMwP4kMpQXKHh1-1
 - **FigJam Research:** https://www.figma.com/board/DngkJ88oI2EIi8T3Sl9MBc/ux-research-melika-fatahi?t=ouiMwP4kMpQXKHh1-1
+- **Figma Design:** 
