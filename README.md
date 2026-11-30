@@ -23,6 +23,13 @@ ReWear helps people who own many clothes but struggle to create new outfits to d
 
 ## Design Files
 
+## FigJam
+![FigJam](figjam.png)
+
+## Figma Design
+![Figma Design](figma-design.png)
+
+
 - **Figma Design:** https://www.figma.com/design/SS4tu4ICFGQ5SM8OGSOMUG/ux-project-melika-fatahi?t=ouiMwP4kMpQXKHh1-1
 - **FigJam Research:** https://www.figma.com/board/DngkJ88oI2EIi8T3Sl9MBc/ux-research-melika-fatahi?t=ouiMwP4kMpQXKHh1-1
 - **Figma Design:** 
