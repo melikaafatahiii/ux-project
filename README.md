@@ -24,7 +24,7 @@ ReWear helps people who own many clothes but struggle to create new outfits to d
 ## Design Files
 
 ## FigJam
-![FigJam](journey-map.png)
+![FigJam](03-define/img/journey-map.png)
 
 ## Figma Design
 ![Figma Design](affinity-map.png)
