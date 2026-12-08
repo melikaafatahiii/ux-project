@@ -22,6 +22,19 @@ ReWear helps people who own many clothes but struggle to create new outfits to d
 - [ ] Step 6 · Prototype, test, case study (due: final review)
 
 
+<<<<<<< HEAD
 ## AI use
 
 I used ChatGPT to brainstorm ideas for ReWear and help write and refine project texts. I also used it to explore design ideas and prepare visual references. I selected the relevant suggestions, adapted them to my project, and modified the content and structure to match ReWear's concept and requirements. The final decisions about the app's features and design direction were my own.
+=======
+## FigJam
+![FigJam](03-define/img/journey-map.png)
+
+## Figma Design
+![Figma Design](affinity-map.png)
+
+
+- **Figma Design:** https://www.figma.com/design/SS4tu4ICFGQ5SM8OGSOMUG/ux-project-melika-fatahi?t=ouiMwP4kMpQXKHh1-1
+- **FigJam Research:** https://www.figma.com/board/DngkJ88oI2EIi8T3Sl9MBc/ux-research-melika-fatahi?t=ouiMwP4kMpQXKHh1-1
+- **Figma Design:** 
+>>>>>>> 8f93ff5c12e80fffed6ba6059f8d84df1905d6c0
